@@ -30,7 +30,7 @@ local HELP_TEXT = table.concat({
     "H : Help",
     "",
     "{\\b1}[ Shortcut Menu ]{\\b0}",
-    "/ : Shortcut Menu",
+    "Tab (or /) : Shortcut Menu",
     "Shuffle | Loop Playlist/File/Off | Auto Next On/Off | Subtitle Track |",
     "Color -> Contrast/Brightness/Gamma/Saturation |",
     "Speed -> Speed +-0.1 / x0.5 / x2.0 |",
