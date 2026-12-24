@@ -1,0 +1,3 @@
+```text
+%appdata%\Hwize\
+```

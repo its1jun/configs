@@ -1,0 +1,18 @@
+# Format: program.exe width height [x y]
+# Values are in pixels. If x y is omitted, the position is unchanged.
+# Lines starting with # are ignored. Changes apply to windows opened after saving.
+#
+# notepad.exe 800 600
+# calc.exe 400 600 100 100
+
+notepad.exe 1000 750
+
+chrome.exe 1300 950
+
+zen.exe 1300 850
+
+explorer.exe 1150 750
+
+spotify.exe 1100 800
+
+winword.exe 1100 1000
